@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f8fa;
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/*  통계 카드  */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-title {
+  color: #777;
+  font-size: 14px;
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: white;
+}
+
+.blue {
+  background: #3b82f6;
+}
+.green {
+  background: #22c55e;
+}
+.purple {
+  background: #a855f7;
+}
+
+/* 액션 카드 */
+.action-grid {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.action-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.action-card h3 {
+  margin: 0;
+}
+
+.action-card p {
+  margin: 6px 0 0;
+  color: #666;
+}
+
+.action-icon {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/*  최근 등록 물품  */
+.list-card {
+  margin-top: 30px;
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.list-card h2 {
+  margin-bottom: 20px;
+}
+
+.item-row {
+  padding: 16px 0;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item-row:first-of-type {
+  border-top: none;
+}
+
+.item-row p {
+  margin: 4px 0 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.item-right {
+  text-align: right;
+}
+
+.item-right span {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  color: #555;
+}
+
+/*  클릭 가능 효과  */
+.clickable {
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.clickable:hover {
+  border-color: #3b82f6;
+}
+
+.clickable:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.clickable:active {
+  transform: scale(0.98);
+}
